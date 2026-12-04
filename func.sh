@@ -16,14 +16,14 @@ echo "Error:: you must have sudo access to execute this script"
 exit 1   #other than 0
 fi
 
-dnf list installed mysql
+dnf list installed nginx
 
 if [ $? -ne 0 ]
 then # not installed
-dnf install mysql -y
-validate $? "installing mysql"
+dnf install nginx -y
+validate $? "installing nginx"
 else
-echo "mysql is already... INSTALLED"
+echo "nginx is already... Installed"
 fi
 
 dnf list installed git
