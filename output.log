@@ -1,0 +1,48 @@
+-bash: ls-l: command not found
+addition.sh
+cloop.sh
+color.sh
+condfunc.sh
+file1.sh
+func.sh
+hello.sh
+hey.sh
+install-mysql.sh
+local.sh
+ls-file.txt
+movies.sh
+output.log
+pao.sh
+practice-stiring.sh
+return.sh
+simple.sh
+sne.sh
+str-var.sh
+strings.sh
+sysvar.sh
+var.sh
+variables.sh
+total 92
+-rw-r--r--. 1 ec2-user ec2-user 131 Dec  9 05:08 addition.sh
+-rw-r--r--. 1 ec2-user ec2-user 171 Dec  9 05:08 cloop.sh
+-rw-r--r--. 1 ec2-user ec2-user 198 Dec  9 05:08 color.sh
+-rw-r--r--. 1 ec2-user ec2-user  15 Dec  9 05:08 condfunc.sh
+-rw-r--r--. 1 ec2-user ec2-user  79 Dec  9 05:08 file1.sh
+-rw-r--r--. 1 ec2-user ec2-user 573 Dec  9 05:08 func.sh
+-rw-r--r--. 1 ec2-user ec2-user 154 Dec  9 05:08 hello.sh
+-rw-r--r--. 1 ec2-user ec2-user  61 Dec  9 05:08 hey.sh
+-rw-r--r--. 1 ec2-user ec2-user 401 Dec  9 05:08 install-mysql.sh
+-rw-r--r--. 1 ec2-user ec2-user 135 Dec  9 05:08 local.sh
+-rw-r--r--. 1 ec2-user ec2-user 178 Dec  9 05:08 ls-file.txt
+-rw-r--r--. 1 ec2-user ec2-user 272 Dec  9 05:08 movies.sh
+-rw-r--r--. 1 ec2-user ec2-user 271 Dec  9 06:17 output.log
+-rw-r--r--. 1 ec2-user ec2-user 199 Dec  9 05:08 pao.sh
+-rw-r--r--. 1 ec2-user ec2-user 197 Dec  9 05:08 practice-stiring.sh
+-rw-r--r--. 1 ec2-user ec2-user 187 Dec  9 05:08 return.sh
+-rw-r--r--. 1 ec2-user ec2-user 318 Dec  9 05:08 simple.sh
+-rw-r--r--. 1 ec2-user ec2-user  69 Dec  9 05:08 sne.sh
+-rw-r--r--. 1 ec2-user ec2-user 189 Dec  9 05:08 str-var.sh
+-rw-r--r--. 1 ec2-user ec2-user 165 Dec  9 05:08 strings.sh
+-rw-r--r--. 1 ec2-user ec2-user 313 Dec  9 05:08 sysvar.sh
+-rw-r--r--. 1 ec2-user ec2-user 129 Dec  9 05:08 var.sh
+-rw-r--r--. 1 ec2-user ec2-user 307 Dec  9 05:08 variables.sh
