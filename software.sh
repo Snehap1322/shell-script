@@ -17,7 +17,7 @@ fi
 }
 
 #check root user
-if [ "(id -u)" -ne 0 ]
+if [ "$(id -u)" -ne 0 ]
 then 
 log "WARNING: Please run as root"
 exit 1
