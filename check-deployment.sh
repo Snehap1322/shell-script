@@ -6,7 +6,7 @@ log() {
 }
 
 validate() {
-    if [ "$?" -ne 0 ]
+    if [ "$1" -ne 0 ]
     then 
     log "$2... FAILURE"
     exit 1
@@ -16,7 +16,7 @@ fi
 }
 
 check_file() {
-    if [ -f "devops-app/$file" ]
+    if [ -f "devops-app/$1" ]
     then 
     log "$1 file exists"
 else 
