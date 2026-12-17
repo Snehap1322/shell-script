@@ -16,7 +16,7 @@ fi
 }
 
 check_file() {
-    if [ -f "$1" ]
+    if [ -f "devops-app/$file" ]
     then 
     log "$1 file exists"
 else 
