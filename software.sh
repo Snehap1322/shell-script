@@ -28,7 +28,7 @@ install_package() {
 
 local package="$1"
 
-if dnf list installed "$package" > /dev/null 2>&1
+if command -v "$package" > /dev/null 2>&1
 then 
 log "$package is already installed"
 else
