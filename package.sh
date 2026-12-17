@@ -16,7 +16,7 @@ log "$2 is success"
 fi
 }
 
-if [ "(id -u)" -ne 0 ]
+if [ "$(id -u)" -ne 0 ]
 then
 log "WARNING: Please run this script as root user"
 exit 1
@@ -35,4 +35,4 @@ else
 log "nginx is already installed"
 fi
 log "nginx installation script completed"
- 
+
