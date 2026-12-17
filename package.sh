@@ -1,13 +1,13 @@
 #!/bin/bash
 
-Log_FILE="package.log"
+LOG_FILE="package.log"
 
 log() {
     echo "$(date '+%F %T') -$1" | tee -a "$LOG_FILE"
 }
 
 validate() {
-    if [ "$? -ne 0 ]
+    if [ "$?" -ne 0 ]
     then 
     log "$2 is Failure"
 
@@ -25,7 +25,7 @@ fi
 log "nginx installation script started"
 
 dnf list installed nginx > /dev/null 2>&1
-if [ $? -ne 0 ]
+if [ "$?" -ne 0 ]
 then
 log "nginx is not installed, installing nginx"
 
