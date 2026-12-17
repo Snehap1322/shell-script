@@ -12,6 +12,7 @@ validate() {
     exit 1
 else
 log "$2... SUCCESS"
+fi
 }
 
 check_file() {
