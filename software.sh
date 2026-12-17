@@ -2,12 +2,12 @@
 LOG_FILE="software.log"
 
 log() {
-log "$(date '+%F %T') -$1" | tee -a "LOG_FILE"
+echo "$(date '+%F %T') -$1" | tee -a "$LOG_FILE"
 }
 
 #check installation result
 validate() {
-    if [ "$1" -ne 0]
+    if [ "$1" -ne 0 ]
     then
     log "$2... FAILURE"
     exit 1
